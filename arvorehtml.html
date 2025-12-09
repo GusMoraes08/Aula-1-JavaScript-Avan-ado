@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árvore HTML</title>
+</head>
+<body>
+    <div>
+        <h1>Bem vindo ao módulo de Java Script Avançado</h1>
+        <p class="nome">Descrição</p>
+        <p class="nome">Gabriela</p>
+        <p>Pedro</p>
+        <p class="nome">Emilly</p>
+        <p class="nome">Gustavo</p>
+    </div>
+
+    <script>
+        console.log(window.document);
+        console.log(document);
+
+        document.title = "DOM";
+
+        var título = document.getElementById("Título");
+        console.log(titulo);
+
+        var título = document.getElementsByClassName("nome");
+        console.log(nome);
+        console.log(nome[1]);
+    </script>
+</body>
+</html>

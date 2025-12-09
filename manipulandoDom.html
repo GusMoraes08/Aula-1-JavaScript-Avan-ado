@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulando elemento</title>
+</head>
+<body>
+    <h1 id="titulo">Lista Doce</h1>
+
+    <ul>
+        <li class="doce">Brigadeiro</li>
+        <li class="doce">Beijinho</li>
+        <li class="doce">Bolo de Cenoura</li>
+    </ul>
+
+    <script>
+        var título = document.getElementById("titulo");
+        var doces = document.getElementsByClassName("Doce");
+
+        console.log(titulo);
+        console.log(doces);
+
+
+        console.log(titulo.textContent);
+        titulo.textContent = "Doces Preferidos";
+        console.log(titulo.textContent);
+
+
+        console.log(titulo.innerText);
+        titulo.innerText = "Doces Deliciosos";
+        console.log(tiulo.innerText);
+
+        console.log(titulo.innerHTML);
+        titulo.innerHTML = "<em>Doces Preferidos</em>";
+
+
+        const criandoTagP = document.createElement("p");
+        criandoTagP.innerText = "Quase chegando o Natal";
+        document.body.appendChild(criandoTagP);
+    </script>
+</body>
+</html>

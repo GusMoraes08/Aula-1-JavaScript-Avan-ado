@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Notas com JS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        /* Classes definidas pelo JS */
+        .aprovado {
+            background-color: green; 
+        }
+        .recuperacao {
+            background-color: red; 
+        }
+        .reprovado {
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Boletim de Alunos</h1>
+
+    <div id="tabelaContainer"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
